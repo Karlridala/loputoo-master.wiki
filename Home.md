@@ -6,7 +6,7 @@ Rakenduses on vaid 1 nupp ja 2 täringut. Täringud muudavad väärtust kui vaju
 
 public class MainActivity extends AppCompatActivity {
 
-    public static final Random RANDOM = new Random();// teeb randomi millega saame random arve.
+    public static final Random RANDOM = new Random();// Sellega saame suvalise arvu
     private Button rollDices;
     private ImageView imageView1, imageView2;
 
@@ -37,3 +37,9 @@ public class MainActivity extends AppCompatActivity {
         return RANDOM.nextInt(6) + 1;// Võtab suvalise arvu 1-6.
     }
 }
+
+
+
+Kasutasin Google tõlget, et tõlkida käske.
+Täringute pildid võetud lehelt: https://www.iconfu.com/collections/paper/sets/10-paper_icons/1638-die_icon
+Prototüüpi link: https://app.moqups.com/karlridala/R5xw83gsCr/view/page/a2b392450
